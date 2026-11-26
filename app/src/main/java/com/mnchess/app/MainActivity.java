@@ -1,0 +1,3 @@
+package com.mnchess.app;
+import android.app.Activity;import android.os.Bundle;import android.webkit.WebView;import android.webkit.WebSettings;import android.view.Window;import android.view.WindowManager;
+public class MainActivity extends Activity { public void onCreate(Bundle b){super.onCreate(b);Window w=getWindow();w.setStatusBarColor(0xff120b07);w.setNavigationBarColor(0xff120b07);WebView v=new WebView(this);v.setBackgroundColor(0xff120b07);WebSettings s=v.getSettings();s.setJavaScriptEnabled(true);s.setDomStorageEnabled(true);s.setAllowFileAccess(true);s.setAllowContentAccess(true);v.loadUrl("file:///android_asset/index.html");setContentView(v);} }
